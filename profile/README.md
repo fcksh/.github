@@ -12,7 +12,7 @@ We build Docker-based playgrounds where you can:
 
 ### Playgrounds
 
-🚧 **Root-Me** — Linux privilege escalation *(Coming first)*
+**[Root-Me](https://github.com/fcksh/root-me)** — Linux privilege escalation
 
 More playgrounds coming soon.
 
